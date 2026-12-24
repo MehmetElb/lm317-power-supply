@@ -64,6 +64,10 @@ It did not work the first time. I had to make the board several times.
 - One side of the transformer is at mains voltage. Mains wiring needs a closed, insulated box and a fuse.
 - I etched with hydrochloric acid and hydrogen peroxide. This mixture gives off toxic chlorine gas, so I do not recommend it for home use.
 
+## What I learned
+
+This was a while ago and I did not take notes, so I only remember the general picture. I went through every step of making a board once: schematic, layout, etching, drilling and soldering. I also saw that a design that looks fine on the screen can still fail when you make it by hand, and that trying again is part of the work.
+
 ## What I would do differently now
 
 - Measure the output range, the ripple and the voltage under load, and write the results down. I have no measurements from this project, and the circuit is no longer assembled.
